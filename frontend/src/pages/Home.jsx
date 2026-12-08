@@ -55,7 +55,7 @@ export const Home = () => {
       
       if (response.data.status === 'success') {
         toast.success('Uw aanvraag is succesvol verzonden!');
-        toast.info('U ontvangt binnen enkele minuten een bevestigingsmail.', { duration: 5000 });
+        toast.info('Ik neem zo spoedig mogelijk contact met u op.', { duration: 5000 });
         setFormData({ name: '', email: '', phone: '', location: '', message: '' });
       }
     } catch (error) {
